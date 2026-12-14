@@ -24,6 +24,8 @@ export const LINKS = {
   // Direct online ordering (Mahabelly)
   orderDirect: 'https://mahabelly.co/onlineorder/order',
   reserve: 'https://linktr.ee/mahabelly',
+  // Christmas '26 booking page (internal page linking to Razorpay), same as Onam '26 had
+  christmas: '/christmas-2026',
   // Placeholder form / enquiry destinations — to be replaced by the client
   cateringEnquiry: '#',
   pressKit: '#',

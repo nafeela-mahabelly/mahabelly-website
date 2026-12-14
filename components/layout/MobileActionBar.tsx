@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { CalendarCheck, ShoppingBag, BookOpen, Phone } from 'lucide-react'
+import { CalendarCheck, ShoppingBag, Sparkles, Phone } from 'lucide-react'
 import { LINKS, SITE, waLink } from '@/lib/site'
 import { useReserve } from '@/components/reserve/ReserveModal'
 import WhatsAppIcon from '@/components/ui/WhatsAppIcon'
@@ -11,7 +11,8 @@ const cell =
 
 /**
  * Sticky bottom bar — mobile/tablet only (below xl).
- * Reserve + Order + Menus, plus Call and WhatsApp docked as icon buttons so
+ * Reserve + Order + Christmas ’26 (in place of Menus until the event is over,
+ * as Onam ’26 had), plus Call and WhatsApp docked as icon buttons so
  * they never float over page content, text or form fields on small screens.
  * (On xl+ Call/WhatsApp sit in the header instead — see Navbar.)
  */
@@ -31,9 +32,9 @@ export default function MobileActionBar() {
           <ShoppingBag size={15} className="shrink-0" />
           Order
         </Link>
-        <Link href="/menu" className={`${cell} text-ink bg-gold active:bg-gold-light`}>
-          <BookOpen size={15} className="shrink-0" />
-          Menus
+        <Link href={LINKS.christmas} className={`${cell} text-ink bg-gold active:bg-gold-light`}>
+          <Sparkles size={15} className="shrink-0 hidden min-[360px]:block" />
+          Christmas
         </Link>
         <a href={`tel:${SITE.phoneRaw}`} aria-label="Call Mahabelly" className={`${cell} text-white bg-[#1B4D3E] active:opacity-90`}>
           <Phone size={18} />

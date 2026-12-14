@@ -5,7 +5,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
-import { Menu, X, CalendarCheck, ShoppingBag, Phone } from 'lucide-react'
+import { Menu, X, CalendarCheck, ShoppingBag, Phone, Sparkles } from 'lucide-react'
 import { ALL_NAV, LINKS, SITE, waLink } from '@/lib/site'
 import { useReserve } from '@/components/reserve/ReserveModal'
 import WhatsAppIcon from '@/components/ui/WhatsAppIcon'
@@ -154,6 +154,9 @@ export default function Navbar() {
               ))}
             </nav>
             <div className="px-8 mt-6 space-y-3">
+              <Link href={LINKS.christmas} className="btn bg-gold text-ink hover:bg-gold-light w-full">
+                <Sparkles size={15} /> Book Christmas ’26
+              </Link>
               <div className="grid grid-cols-2 gap-3">
                 <button type="button" onClick={() => { setOpen(false); openReserve() }} className="btn-outline w-full">
                   <CalendarCheck size={15} /> Reserve
