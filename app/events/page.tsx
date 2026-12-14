@@ -83,7 +83,7 @@ export default function EventsPage() {
                 <Sparkles size={24} className="text-gold" />
                 <h3 className="font-display text-xl font-bold text-ink mt-3">More celebrations coming</h3>
                 <p className="text-sm text-charcoal-soft mt-2 max-w-xs">
-                  Vishu, Christmas and other special menus will appear here through the year.
+                  Vishu and other special menus will appear here through the year.
                 </p>
               </div>
             </Reveal>
