@@ -23,13 +23,14 @@ const UPCOMING_EVENTS: {
   title: string
   when: string
   blurb: string
-  image?: string
+  image: string
   href: string
 }[] = [
   {
     title: CHRISTMAS.title,
     when: CHRISTMAS.when,
     blurb: `${CHRISTMAS.tagline} ${CHRISTMAS.price}. ${CHRISTMAS.seats}.`,
+    image: CHRISTMAS.banner,
     href: LINKS.christmas,
   },
 ]
@@ -59,11 +60,9 @@ export default function EventsPage() {
                   href={e.href}
                   className="lift group flex flex-col h-full overflow-hidden rounded-2xl border border-ink/10 bg-cream-soft"
                 >
-                  {e.image && (
-                    <div className="relative aspect-[16/9] overflow-hidden">
-                      <Image src={e.image} alt={e.title} fill className="object-cover group-hover:scale-105 transition-transform duration-700" sizes="(max-width:768px) 100vw, 50vw" />
-                    </div>
-                  )}
+                  <div className="relative aspect-[16/9] overflow-hidden">
+                    <Image src={e.image} alt={e.title} fill className="object-cover group-hover:scale-105 transition-transform duration-700" sizes="(max-width:768px) 100vw, 50vw" />
+                  </div>
                   <div className="p-6">
                     <p className="flex items-center gap-1.5 font-sans text-[11px] tracking-widest uppercase text-red">
                       <CalendarDays size={13} /> {e.when}

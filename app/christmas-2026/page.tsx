@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { ExternalLink, Utensils, Info, Sparkles } from 'lucide-react'
 import Breadcrumbs from '@/components/ui/Breadcrumbs'
 import Reveal from '@/components/ui/Reveal'
@@ -35,8 +36,17 @@ function BookingCard() {
 export default function Christmas2026Page() {
   return (
     <>
-      {/* Hero */}
+      {/* Hero with a half-translucent festive backdrop (as Onam ’26 had) */}
       <header className="relative bg-ink pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
+        <Image
+          src={CHRISTMAS.banner}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center opacity-[0.65]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/45" />
         <div className="container-x relative">
           <Reveal>
             <Breadcrumbs

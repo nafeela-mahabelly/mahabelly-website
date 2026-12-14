@@ -19,6 +19,8 @@ export const CHRISTMAS = {
   seats: 'Limited seats',
   // Razorpay payment page supplied by Mahabelly
   bookingUrl: 'https://pages.razorpay.com/pl_UBrezpH7jWbVWJ/view',
+  // Banana-leaf artwork from the Nasrani Sadya poster (Events card + booking page backdrop)
+  banner: '/festivals/christmas-banner.jpg',
 }
 
 export const CHRISTMAS_BOOKING = {
