@@ -21,6 +21,8 @@ export const CHRISTMAS = {
   bookingUrl: 'https://pages.razorpay.com/pl_UBrezpH7jWbVWJ/view',
   // Banana-leaf artwork from the Nasrani Sadya poster (Events card + booking page backdrop)
   banner: '/festivals/christmas-banner.jpg',
+  // "Merry Christmas! Have some more." banner supplied by Mahabelly (shown on the booking page)
+  greeting: '/festivals/christmas-greeting.jpg',
 }
 
 export const CHRISTMAS_BOOKING = {

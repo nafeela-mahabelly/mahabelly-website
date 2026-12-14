@@ -76,6 +76,18 @@ export default function Christmas2026Page() {
             <BookingCard />
           </Reveal>
 
+          {/* Merry Christmas banner */}
+          <Reveal>
+            <Image
+              src={CHRISTMAS.greeting}
+              alt="Merry Christmas from Mahabelly: friends celebrating around a Christmas table with appam, stew and plum cake"
+              width={1640}
+              height={624}
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="w-full h-auto rounded-2xl border border-ink/10"
+            />
+          </Reveal>
+
           {/* The menu (from the Nasrani Sadya poster) */}
           <Reveal>
             <div className="flex items-center gap-3 mb-6">
