@@ -52,10 +52,15 @@ export default function MenuFlipbook({ pages, label = 'menu' }: Props) {
 
   return (
     <div className="mt-12">
-      {/* Stage */}
-      <div className="relative select-none">
+      {/* Stage: sized to the current page, so every page (tall or wide) is shown
+          as large as possible: full width on phones, as tall as the screen allows
+          on larger screens (screen height minus the header and a little space). */}
+      <div
+        className="relative select-none mx-auto"
+        style={{ width: `min(100%, calc((100vh - 8rem) * ${page.w / page.h}))` }}
+      >
         <div
-          className="relative flex items-center justify-center h-[58vh] sm:h-[70vh] rounded-2xl border border-ink/10 bg-cream-soft overflow-hidden"
+          className="relative flex items-center min-h-48 rounded-2xl border border-ink/10 bg-cream-soft overflow-hidden"
           onTouchStart={onTouchStart}
           onTouchEnd={onTouchEnd}
         >
@@ -63,7 +68,9 @@ export default function MenuFlipbook({ pages, label = 'menu' }: Props) {
           <img
             src={page.src}
             alt={`${label}, page ${i + 1} of ${total}`}
-            className="max-h-full max-w-full object-contain cursor-zoom-in shadow-sm"
+            width={page.w}
+            height={page.h}
+            className="block w-full h-auto cursor-zoom-in shadow-sm"
             onClick={() => setFull(true)}
             draggable={false}
           />
