@@ -29,7 +29,7 @@ const UPCOMING_EVENTS: {
   {
     title: CHRISTMAS.title,
     when: CHRISTMAS.when,
-    blurb: `${CHRISTMAS.tagline} ${CHRISTMAS.price}. ${CHRISTMAS.seats}.`,
+    blurb: `${CHRISTMAS.tagline} ${CHRISTMAS.dinnerSlots}. ${CHRISTMAS.price}. ${CHRISTMAS.seats}.`,
     image: CHRISTMAS.banner,
     href: LINKS.christmas,
   },

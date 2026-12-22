@@ -7,9 +7,9 @@ import { CHRISTMAS, CHRISTMAS_BOOKING, CHRISTMAS_MENU } from '@/lib/christmas'
 
 // Christmas 2026 booking page: same layout and style as the Onam 2026 booking page.
 export const metadata = pageMeta({
-  title: 'Book Nasrani Sadya: Christmas Lunch 2026 | Mahabelly',
+  title: 'Book Nasrani Sadya: Christmas Feast 2026 | Mahabelly',
   description:
-    'Book Mahabelly’s Nasrani Sadya, a Christmas feast served on a banana leaf. Christmas lunch at Mahabelly Saket on 25 December 2026, ₹1,999 per person (taxes extra). Limited seats. Book online via Razorpay.',
+    'Book Mahabelly’s Nasrani Sadya, a Christmas feast served on a banana leaf. Christmas lunch and dinner at Mahabelly Saket on 25 December 2026 (dinner slots at 7 pm, 8:15 pm and 9:30 pm), ₹1,999 per person (taxes extra). Limited seats. Book online via Razorpay.',
   path: '/christmas-2026',
 })
 
@@ -24,6 +24,7 @@ function BookingCard() {
       <span className="flex-1 min-w-0">
         <span className="block font-display text-lg font-bold text-ink">{CHRISTMAS_BOOKING.label}</span>
         <span className="block text-xs text-charcoal-mute mt-0.5">{CHRISTMAS_BOOKING.where}</span>
+        <span className="block text-xs font-semibold text-ink mt-1">{CHRISTMAS.dinnerSlots}</span>
         <span className="block font-sans text-sm font-semibold text-red mt-1.5">{CHRISTMAS.price}</span>
       </span>
       <span className="inline-flex items-center gap-1.5 shrink-0 font-sans text-[11px] font-semibold tracking-widest uppercase bg-ink text-cream-soft rounded-full px-4 py-2.5 group-hover:bg-red transition-colors">

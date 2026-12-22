@@ -1,5 +1,5 @@
 // ────────────────────────────────────────────────────────────────
-//  Nasrani Sadya: Christmas Lunch 2026, details & Razorpay booking link
+//  Nasrani Sadya: Christmas Feast 2026 (lunch & dinner), details & Razorpay booking link
 //  Source: Mahabelly's Nasrani Sadya posters (Dec 2026).
 //  Same set-up as Onam 2026: the gold "Book Christmas ’26" buttons lead to
 //  the /christmas-2026 booking page, which opens the Razorpay page.
@@ -10,10 +10,12 @@ export const CHRISTMAS = {
   year: '2026',
   title: 'Nasrani Christmas Sadya 2026',
   name: 'Nasrani Sadya',
-  occasion: 'Christmas Lunch at Mahabelly Saket',
+  occasion: 'Christmas Feast at Mahabelly Saket',
   date: '25 December 2026',
-  when: '25 Dec 2026 (Lunch) · Mahabelly Saket',
+  when: '25 Dec 2026 (Lunch & Dinner) · Mahabelly Saket',
   tagline: 'A Christmas feast served on a banana leaf.',
+  // Dinner reservations added (slots supplied by Mahabelly, 22 Dec 2026)
+  dinnerSlots: 'Dinner slots: 7 pm, 8:15 pm and 9:30 pm',
   strap: 'Christmas, with a very Kerala appetite.',
   price: '₹1,999 per person · taxes extra',
   seats: 'Limited seats',
@@ -27,7 +29,7 @@ export const CHRISTMAS = {
 
 export const CHRISTMAS_BOOKING = {
   label: 'Mahabelly Saket',
-  format: 'Dine-In · Christmas Lunch',
+  format: 'Dine-In · Christmas Feast',
   where: 'First Floor, Commons, DLF Avenue Mall, Saket',
 }
 
