@@ -16,10 +16,14 @@ export const MENU_BOOKS: Record<string, MenuBookPage[]> = {
     { src: '/menus/saket/p02.jpg', w: 2200, h: 1556 },
     { src: '/menus/saket/p03.jpg', w: 2200, h: 1556 },
     { src: '/menus/saket/p04.jpg', w: 2200, h: 1556 },
-    { src: '/menus/saket/p05.jpg', w: 1556, h: 2200 },
-    { src: '/menus/saket/p06.jpg', w: 1556, h: 2200 },
-    { src: '/menus/saket/p07.jpg', w: 1551, h: 2200 },
-    { src: '/menus/saket/p08.jpg', w: 1551, h: 2200 },
+    // Dine-in specials (December 2026 menu PDFs)
+    { src: '/menus/saket/seasons-specials-1.jpg', w: 1556, h: 2200 },
+    { src: '/menus/saket/seasons-specials-2.jpg', w: 1556, h: 2200 },
+    { src: '/menus/saket/chatti-choru.jpg', w: 1556, h: 2200 },
+    { src: '/menus/saket/lunch-combos.jpg', w: 1556, h: 2200 },
+    { src: '/menus/saket/tea-time.jpg', w: 1556, h: 2200 },
+    { src: '/menus/saket/mocktails.jpg', w: 1760, h: 2200 },
+    { src: '/menus/saket/ice-creams.jpg', w: 1760, h: 2200 },
   ],
   'canteen-saidulajab': [
     { src: '/menus/canteen-saidulajab/p01.jpg', w: 2200, h: 1556 },
