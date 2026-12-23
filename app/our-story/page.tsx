@@ -35,16 +35,16 @@ export default function OurStoryPage() {
           <Reveal delay={0.1} className="prose-belly">
             {/* The single founder introduction on this page */}
             <p className="text-lg text-charcoal leading-relaxed">
-              Mahabelly was founded in Delhi in 2015 by childhood friends <strong>Zachariah Jacob</strong>, <strong>Thomas Fenn</strong> and <strong>Dr. Prem Kiran</strong>. What began as a college dream became a restaurant built with determination, support from friends and family, and a belief that Kerala’s food and culture deserved a larger stage.
+              Mahabelly began with two friends missing the food of home. School and college friends <strong>Zachariah Jacob</strong> and <strong>Thomas Fenn</strong> founded it in Delhi in 2015, soon joined by their school friend <strong>Dr. Prem Kiran</strong>. Together, they turned a college dream into a restaurant with a simple belief: Kerala’s food and culture deserved a larger stage.
             </p>
             <p>
-              Thomas has since hung up his boots at Mahabelly. His contribution to its founding years remains a valued part of the story, and the team looks back on that chapter with gratitude.
+              Prem retired in 2021 and Thomas in 2026. Mahabelly remains deeply indebted to both for their belief, dedication and the years they gave to building it. Thomas, especially, helped turn an idea on paper into the brand it is today. His contribution runs through Mahabelly’s identity and will always be an inseparable part of its story.
             </p>
             <p>
-              Mahabelly is run by Zachariah Jacob with the support of his family. The mission is bigger than running restaurants. It is about celebrating Kerala through food, festivals, stories, experiences and community. It is also about creating opportunities for the people building Mahabelly and sharing the warmth and depth of Kerala’s culture with people from every background.
+              Today, Zachariah runs Mahabelly with the support of his family and team. The purpose remains personal: to celebrate Kerala through food, festivals, stories and community, while creating opportunities for the people who make it possible.
             </p>
             <p>
-              For Malayalis, Mahabelly is a taste of home. For those discovering Kerala for the first time, it is an invitation to pull up a chair and explore, one honest and generous meal at a time.
+              For Malayalis, a little closer to home. For everyone else, a warm welcome to the table. More Malayali food for more people.
             </p>
           </Reveal>
         </div>
