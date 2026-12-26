@@ -7,8 +7,7 @@ import Reveal from '@/components/ui/Reveal'
 import CTABand from '@/components/layout/CTABand'
 import { pageMeta } from '@/lib/seo'
 import { ONAM_2026_ARCHIVE } from '@/lib/onam'
-import { CHRISTMAS } from '@/lib/christmas'
-import { LINKS } from '@/lib/site'
+import { CHRISTMAS_2026_ARCHIVE } from '@/lib/christmas'
 
 export const metadata = pageMeta({
   title: 'Events & Festivals | Mahabelly Delhi NCR',
@@ -25,17 +24,9 @@ const UPCOMING_EVENTS: {
   blurb: string
   image: string
   href: string
-}[] = [
-  {
-    title: CHRISTMAS.title,
-    when: CHRISTMAS.when,
-    blurb: `${CHRISTMAS.tagline} ${CHRISTMAS.dinnerSlots}. ${CHRISTMAS.price}. ${CHRISTMAS.seats}.`,
-    image: CHRISTMAS.banner,
-    href: LINKS.christmas,
-  },
-]
+}[] = []
 
-const PAST_EVENTS = [ONAM_2026_ARCHIVE]
+const PAST_EVENTS = [CHRISTMAS_2026_ARCHIVE, ONAM_2026_ARCHIVE]
 
 export default function EventsPage() {
   return (

@@ -23,7 +23,6 @@ const columns = [
     links: [
       { label: 'Reserve a Table', href: LINKS.reserve, external: true, reserve: true },
       { label: 'Order Online', href: LINKS.orderOnline },
-      { label: 'Book Christmas ’26', href: LINKS.christmas },
       { label: 'Catering', href: '/catering' },
       { label: 'Contact Us', href: '/contact' },
     ],

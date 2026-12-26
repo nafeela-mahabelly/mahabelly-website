@@ -1,10 +1,19 @@
 // ────────────────────────────────────────────────────────────────
-//  Nasrani Sadya: Christmas Feast 2026 (lunch & dinner), details & Razorpay booking link
+//  Nasrani Sadya: Christmas Feast 2026 — ARCHIVED (event concluded, bookings closed)
+//  The booking buttons and Razorpay payment link were removed after the event
+//  (as was done for Onam 2026). This file only holds the non-booking archive
+//  shown under Past Events (/events) and on the /christmas-2026 archive page.
 //  Source: Mahabelly's Nasrani Sadya posters (Dec 2026).
-//  Same set-up as Onam 2026: the gold "Book Christmas ’26" buttons lead to
-//  the /christmas-2026 booking page, which opens the Razorpay page.
-//  After the event, remove the buttons and booking link (as was done for Onam).
 // ────────────────────────────────────────────────────────────────
+
+export const CHRISTMAS_2026_ARCHIVE = {
+  title: 'Nasrani Christmas Sadya 2026',
+  closedNote:
+    'Bookings closed. Thank you for joining us for our Christmas Feast 2026. Look back at the menu from the feast and stay in touch for future celebrations.',
+  when: 'December 2026',
+  image: '/festivals/christmas-banner.jpg',
+  href: '/christmas-2026',
+}
 
 export const CHRISTMAS = {
   year: '2026',
@@ -14,23 +23,11 @@ export const CHRISTMAS = {
   date: '25 December 2026',
   when: '25 Dec 2026 (Lunch & Dinner) · Mahabelly Saket',
   tagline: 'A Christmas feast served on a banana leaf.',
-  // Dinner reservations added (slots supplied by Mahabelly, 22 Dec 2026)
-  dinnerSlots: 'Dinner slots: 7 pm, 8:15 pm and 9:30 pm',
   strap: 'Christmas, with a very Kerala appetite.',
-  price: '₹1,999 per person · taxes extra',
-  seats: 'Limited seats',
-  // Razorpay payment page supplied by Mahabelly
-  bookingUrl: 'https://pages.razorpay.com/pl_UBrezpH7jWbVWJ/view',
-  // Banana-leaf artwork from the Nasrani Sadya poster (Events card + booking page backdrop)
+  // Banana-leaf artwork from the Nasrani Sadya poster (Past Events card + archive page backdrop)
   banner: '/festivals/christmas-banner.jpg',
-  // "Merry Christmas! Have some more." banner supplied by Mahabelly (shown on the booking page)
+  // "Merry Christmas! Have some more." banner supplied by Mahabelly (shown on the archive page)
   greeting: '/festivals/christmas-greeting.jpg',
-}
-
-export const CHRISTMAS_BOOKING = {
-  label: 'Mahabelly Saket',
-  format: 'Dine-In · Christmas Feast',
-  where: 'First Floor, Commons, DLF Avenue Mall, Saket',
 }
 
 export interface ChristmasDish {
